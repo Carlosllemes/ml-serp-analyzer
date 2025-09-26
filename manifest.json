@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "ML SERP Analyzer",
+  "version": "1.0",
+  "description": "Analisa preços na SERP do Mercado Livre",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://lista.mercadolivre.com.br/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://lista.mercadolivre.com.br/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
